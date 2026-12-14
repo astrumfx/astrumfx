@@ -6,7 +6,7 @@
 <p align="center">
 <img width="390" src="https://i.postimg.cc/vTXptm2h/IMG-1420.png" alt="intro">
 <p align="center">
-<img width="390" src="https://i.postimg.cc/13pzTw6q/163F2F1C-4C34-4123-AC05-1F1851920426.png" alt="intro2">
+<img width="390" src="https://i.ibb.co/1tFB49W7/163-F2-F1-C-4-C34-4123-AC05-1-F1851920426.png" alt="intro2">
 <p align="center">
   𖹭
 <div align="center">
